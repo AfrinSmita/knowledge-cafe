@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import Blog from '../Blog/Blog';
 import PropTypes from 'prop-types';
 
-const Blogs = ({handleAddToBookmark}) => {
+const Blogs = ({handleAddToBookmark, handleReadingTime}) => {
     const [blogs, setBlogs] = useState([]);
 
     useEffect(() => {
@@ -19,6 +19,7 @@ const Blogs = ({handleAddToBookmark}) => {
                 key={blog.id} 
                 blog={blog}
                 handleAddToBookmark={handleAddToBookmark}
+                handleReadingTime={handleReadingTime}
                 ></Blog>
             )
            }
